@@ -1,0 +1,6 @@
+{
+  "name": "Fruit Studio",
+  "description": "CloudMobile multi-environment workbench for Fruit Android, Termux, Shizuku, and Windows 8 with full code tabs and project export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
